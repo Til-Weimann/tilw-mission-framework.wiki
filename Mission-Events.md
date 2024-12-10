@@ -47,7 +47,7 @@ All terms have an "invert" checkbox, which will invert its result.
 | Term | Description |
 | --- | --- |
 | `TILW_BaseTerm` | Base class for other terms, providing a shared "invert" parameter - not useful for MM.
-| `TILW_LiteralTerm` | Literals represent mission flags, which can either be clear (false) or previously set (true) by another entity, like a trigger.
+| `TILW_LiteralTerm` | Literals represent mission flags, which can either be clear (false) or previously set (true) by something else like a trigger.
 | `TILW_OperatorTerm` | Base class for operation terms, providing a shared "operands" parameter  - not useful for MM.
 | `TILW_ConjunctionTerm` | A conjunction is true when all of its operands are true (false when any are not).
 | `TILW_DisjunctionTerm` | A disjunction is true when any of its operands are true (false when none are true).
