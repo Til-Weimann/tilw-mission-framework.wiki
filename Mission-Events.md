@@ -45,6 +45,7 @@ All terms have an "invert" checkbox, which will invert its result.
 ## Term List
 
 | Term | Description |
+| --- | --- |
 | `TILW_BaseTerm` | Base class for other terms, providing a shared "invert" parameter - not useful for MM.
 | `TILW_LiteralTerm` | Literals represent mission flags, which can either be clear (false) or previously set (true) by another entity, like a trigger.
 | `TILW_OperatorTerm` | Base class for operation terms, providing a shared "operands" parameter  - not useful for MM.
