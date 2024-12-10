@@ -32,3 +32,24 @@ These are many types of instructions:
 | `TILW_ReactivateEventsInstruction` | Allows given mission events (referenced by name) that have already occured to run another time.
 | `TILW_DeactivateEventsInstruction` | Deactivates given mission events (referenced by name), preventing them from running.
 | `TILW_EditRespawnTicketsInstruction` | Edit the number of respawn tickets a given faction has, multiple operations are supported.
+
+
+# Event Condition
+
+The **event condition** defines under what circumstances the event will run.
+It consists of at least one term, but usually multiple nested terms.
+For example, you could make the top level term a conjunction (true if all operands are true), and then add multiple literals (mission flags) as operands.
+When the top level term becomes true, the event will run.
+All terms have an "invert" checkbox, which will invert its result.
+
+## Term List
+
+| Term | Description |
+| `TILW_BaseTerm` | Base class for other terms, providing a shared "invert" parameter - not useful for MM.
+| `TILW_LiteralTerm` | Literals represent mission flags, which can either be clear (false) or previously set (true) by another entity, like a trigger.
+| `TILW_OperatorTerm` | Base class for operation terms, providing a shared "operands" parameter  - not useful for MM.
+| `TILW_ConjunctionTerm` | A conjunction is true when all of its operands are true (false when any are not).
+| `TILW_DisjunctionTerm` | A disjunction is true when any of its operands are true (false when none are true).
+| `TILW_MinjunctionTerm` | A minjunction is true when at least k of its operands are true.
+| `TILW_MaxjunctionTerm` | A maxjunction is true when at most k of its operands are true.
+| `TILW_MatchjunctionTerm` | A matchjunction is true when exactly k of its operands are true.
