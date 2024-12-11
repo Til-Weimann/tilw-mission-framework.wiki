@@ -39,9 +39,11 @@ Detailed explanations of individual parameters can be seen when hovering over th
 # Event Condition
 
 The **event condition** defines under what circumstances the event will run.
+
 It consists of at least one term, but usually multiple nested terms.
 For example, you could make the top level term a conjunction (true if all operands are true), and then add multiple literals (mission flags) as operands.
 When the top level term becomes true, the event will run.
+
 All terms have an "invert" checkbox, which will invert its result.
 
 ## Term List
