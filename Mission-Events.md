@@ -33,6 +33,8 @@ These are many types of instructions:
 | `TILW_DeactivateEventsInstruction` | Deactivates given mission events (referenced by name), preventing them from running.
 | `TILW_EditRespawnTicketsInstruction` | Edit the number of respawn tickets a given faction has, multiple operations are supported.
 
+Detailed explanations of individual parameters can be seen when hovering over them in the Workbench.
+
 
 # Event Condition
 
@@ -54,3 +56,5 @@ All terms have an "invert" checkbox, which will invert its result.
 | `TILW_MinjunctionTerm` | A minjunction is true when at least k of its operands are true.
 | `TILW_MaxjunctionTerm` | A maxjunction is true when at most k of its operands are true.
 | `TILW_MatchjunctionTerm` | A matchjunction is true when exactly k of its operands are true.
+
+As usual, hovering over parameters in the Workbench will give you a more detailed explanation.
