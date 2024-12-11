@@ -64,4 +64,5 @@ As usual, hovering over parameters in the Workbench will give you a more detaile
 
 # Other
 
-Mission events will only run during the game phase, so not until after the briefing has ended.
+- Mission events will only run during the game phase, so not until after the briefing has ended.
+- Each event can only run once, unless it is later reactived by the mentioned ReactivateEventsInstruction.
