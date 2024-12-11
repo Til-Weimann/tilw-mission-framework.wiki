@@ -1,4 +1,4 @@
-# The concept
+# What is a mission event?
 
 A **mission event** is an event that can occur during a mission based on some conditions.
 It can represent almost anything, for example victory for a faction or the spawning of a QRF.
