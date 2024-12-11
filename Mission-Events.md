@@ -60,3 +60,8 @@ All terms have an "invert" checkbox, which will invert its result.
 | `TILW_MatchjunctionTerm` | A matchjunction is true when exactly k of its operands are true.
 
 As usual, hovering over parameters in the Workbench will give you a more detailed explanation.
+
+
+# Other
+
+Mission events will only run during the game phase, so not until after the briefing has ended.
