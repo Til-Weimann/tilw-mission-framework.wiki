@@ -1,1 +1,6 @@
-Welcome to the tilw-mission-framework wiki!
+The [TilW Mission Framework](https://reforger.armaplatform.com/workshop/61F0E6AB2D06B1C6-TilWMissionFramework) is a Reforger mod which can be used to create complex [Reforger Lobby](https://reforger.armaplatform.com/workshop/5EAF2B0473DB5A99-ReforgerLobby) missions.
+
+## Other resources
+- [Framework Guide (Google Doc)](https://docs.google.com/document/d/1FNKqg1FeusZgXq7H6iva-V-8k0VgRRFSbPXcmJ03mHc)
+- [Reforger Lobby MM Guide (Google Doc)](https://docs.google.com/document/d/1yRKSkQ0XSYyxI8OqAjnzKEY8OA1gKogqq4VydXl47OY/)
+- **#tilw-framework-reforger** channel on the [Global Conflicts discord](https://discord.globalconflicts.net/)
