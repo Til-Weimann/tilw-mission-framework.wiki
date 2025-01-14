@@ -14,7 +14,8 @@ As indicated, mission flags are represented through strings.
 
 For example, on a capture trigger, you would have a "flag name" string parameter - capturing the trigger will then set this flag. In a mission event, you might then input the same string in a literal term, which will be true while the flag is set (so while the trigger is captured).
 
-Flag names are case sensitive. Any string is valid - except from empty strings (""), which cannot be set and are always considered false by literal terms.
+> [!NOTE]
+> Flag names are case sensitive. Any string is valid - except from empty strings (""), which cannot be set and are always considered false by literal terms.
 
 More information on usage of flags within event conditions can be found on the [Mission Events](https://github.com/Til-Weimann/tilw-mission-framework/wiki/Mission-Events) page.
 
