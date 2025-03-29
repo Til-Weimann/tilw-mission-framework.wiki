@@ -2,7 +2,7 @@
 
 A mission flag is a boolean variable that can have two states - set (true), and not set / clear (false).
 
-They are identified as strings, with every string mapping to a boolean variable.
+They are identified as strings, you can imagine that every string maps to a boolean variable.
 
 While flags can be set (or cleared) by a variety of things, their main purpose is to be used as literals (variables) in event conditions.
 
