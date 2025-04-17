@@ -12,7 +12,7 @@ Mission events, created in the properties of the framework entity, have the foll
 # Event Instructions
 
 When the condition of a **mission event** is met, its instructions are executed after a set delay.
-These are many types of instructions:
+There are many types of instructions:
 
 ## Instruction List
 
@@ -23,7 +23,7 @@ These are many types of instructions:
 | `TILW_SendMessageInstruction` | Displays a hint message to all players, or optionally only to specified factions.
 | `TILW_SpawnPrefabInstruction` | Spawns the given prefab at the location of another entity, referenced by name.
 | `TILW_SpawnGroupInstruction` | Based on the SpawnPrefabInstruction, has an additional parameter for adding initial waypoints.
-| `TILW_SpawnVehicleInstruction` | Based on the SpawnPrefabInstruction, has additional parameters for spawning vehicle crew and assigning WPs.
+| `TILW_SpawnVehicleInstruction` | Based on the SpawnPrefabInstruction, has additional parameters for spawning vehicle crew.
 | `TILW_AssignWaypointsInstruction` | Adds existing waypoints to existing AI groups, both referenced by name. Optionally, clears already assigned waypoints.
 | `TILW_DeleteEntitiesInstruction` | Deletes existing entities by name, together with any children in their hierarchy.
 | `TILW_SetFlagInstruction` | Sets a given mission flag (true).
@@ -65,5 +65,5 @@ As usual, hovering over parameters in the Workbench will give you a more detaile
 
 # Other
 
-- Mission events will only run during the game phase, so not until after the briefing has ended.
+- Mission events will only run during the game phase, so not until after the briefing has ended - unless the "Pregame Event" checkbox is ticked.
 - Each event can only run once, unless it is later reactived by the mentioned ReactivateEventsInstruction.
