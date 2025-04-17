@@ -27,10 +27,10 @@ The framework has several things that can set mission flags:
 | Name | Type | Description |
 | --- | --- | --- |
 | **TILW_FactionTrigger** | Prefab | Trigger which sets a flag when (not) captured by a given faction - has several parameters like ratio threshold.
-| **TILW_PresenceTrigger** | Prefab | Trigger which sets a flag based on the number of present valid prefabs - has multiple filter options.
+| **TILW_PresenceTrigger** | Prefab | Trigger which sets a flag based on the ratio between specific local and global entities, referenced by name.
 | **TILW_ExfilTrigger** | Prefab | Trigger which sets a flag based on the ratio between local and global faction players.
 | **TILW_Flag_EntityDamage** | Component | Sets a flag based on the entities damage state (alive, damaged, dead/destroyed). Works with everything that has a destruction manager, from vehicles over single characters to destructible props. Also allows selection of specific hit zones, and setting their initial health.
-| **FactionPlayersKilledFlag** | FW Entity | Sets a flag based on the player casualty ratio of a given faction, excluding AI.
+| **Casualty Flags** | FW Entity | Set a flag based on the player or AI casualty ratio of a given faction.
 | **Random Flags** | FW Entity | Randomly set flag on mission start, can be used for mission randomization. RandomFlag is for setting a single variable, FlagSampling will randomly set a given amount of flags from a pool.
 | **TILW_BaseInteraction** | Prefab | Interaction which sets a flag when used by a player. Can be limited to factions.
 | **Flag Instructions** | FW Entity | TILW_SetFlagInstruction and TILW_ClearFlagInstruction can set/clear flags from within mission events.
