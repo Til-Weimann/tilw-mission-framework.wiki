@@ -30,6 +30,7 @@ The framework has several things that can set mission flags:
 | **TILW_PresenceTrigger** | Prefab | Trigger which sets a flag based on the ratio between specific local and global entities, referenced by name.
 | **TILW_ExfilTrigger** | Prefab | Trigger which sets a flag based on the ratio between local and global faction players.
 | **TILW_Flag_EntityDamage** | Component | Sets a flag based on the entities damage state (alive, damaged, dead/destroyed). Works with everything that has a destruction manager, from vehicles over single characters to destructible props. Also allows selection of specific hit zones, and setting their initial health.
+| **TILW_ControlModeFlag** | Component | Sets a flag based on an AI groups control mode (IDLE, FOLLOWING_WAYPOINT, AUTONOMOUS). Can e. g. be used to trigger a QRF when some previously idle AI group detects enemies and enters combat mode. More info on control modes [here](https://github.com/Global-Conflicts-ArmA/gc-reforger-missions/wiki/A-guide-to-AI).
 | **Casualty Flags** | FW Entity | Set a flag based on the player or AI casualty ratio of a given faction.
 | **Random Flags** | FW Entity | Randomly set flag on mission start, can be used for mission randomization. RandomFlag is for setting a single variable, FlagSampling will randomly set a given amount of flags from a pool.
 | **TILW_BaseInteraction** | Prefab | Interaction which sets a flag when used by a player. Can be limited to factions.
