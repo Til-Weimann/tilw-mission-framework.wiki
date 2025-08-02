@@ -32,6 +32,7 @@ There are many types of instructions:
 | `TILW_ReactivateEventsInstruction` | Allows given mission events (referenced by name) that have already occured to run another time.
 | `TILW_DeactivateEventsInstruction` | Deactivates given mission events (referenced by name), preventing them from running.
 | `TILW_EditRespawnTicketsInstruction` | Edit the number of respawn tickets a given faction has, multiple operations are supported.
+| `TILW_RunScriptInstruction` | Run a custom entity script. Only use this if you have scripting experience and can't achieve your goal using regular framework instructions.
 
 Detailed explanations of individual parameters can be seen when hovering over them in the Workbench.
 
@@ -59,6 +60,7 @@ When the literal terms (mission flags) become true, the top level term becomes t
 | `TILW_MinjunctionTerm` | A minjunction is true when at least k of its operands are true.
 | `TILW_MaxjunctionTerm` | A maxjunction is true when at most k of its operands are true.
 | `TILW_MatchjunctionTerm` | A matchjunction is true when exactly k of its operands are true.
+| `TILW_EquivalenceTerm` | An equivalence term is true when its operands are either all true or all false.
 
 As usual, hovering over parameters in the Workbench will give you a more detailed explanation.
 
