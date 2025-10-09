@@ -32,7 +32,9 @@ There are many types of instructions:
 | `TILW_ReactivateEventsInstruction` | Allows given mission events (referenced by name) that have already occured to run another time.
 | `TILW_DeactivateEventsInstruction` | Deactivates given mission events (referenced by name), preventing them from running.
 | `TILW_EditRespawnTicketsInstruction` | Edit the number of respawn tickets a given faction has, multiple operations are supported.
-| `TILW_RunScriptInstruction` | Run a custom entity script. Only use this if you have scripting experience and can't achieve your goal using regular framework instructions.
+| `TILW_EditMapItemInstruction` | Edits an existing briefing or map marker entity.
+| `TILW_RunScriptInstruction` | Run a custom entity script. Only use this if you have scripting experience and can't achieve your goal using regular 
+| `TILW_ServiceVehiclesInstruction` | Repairs, refuels or resupplies vehicles.
 
 Detailed explanations of individual parameters can be seen when hovering over them in the Workbench.
 
