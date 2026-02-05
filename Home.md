@@ -5,6 +5,7 @@ The [TilW Mission Framework](https://reforger.armaplatform.com/workshop/61F0E6AB
 ## Wiki Content
 - [Mission Events](https://github.com/Til-Weimann/tilw-mission-framework/wiki/Mission-Events)
 - [Mission Flags](https://github.com/Til-Weimann/tilw-mission-framework/wiki/Mission-Flags)
+- [Other Features](https://github.com/Til-Weimann/tilw-mission-framework/wiki/Other-Features)
 
 ## Other resources
 - [Framework Guide (Google Doc)](https://docs.google.com/document/d/1FNKqg1FeusZgXq7H6iva-V-8k0VgRRFSbPXcmJ03mHc)
