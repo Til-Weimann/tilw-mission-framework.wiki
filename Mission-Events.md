@@ -35,6 +35,8 @@ There are many types of instructions:
 | `TILW_EditMapItemInstruction` | Edits an existing briefing or map marker entity.
 | `TILW_RunScriptInstruction` | Run a custom entity script. Only use this if you have scripting experience and can't achieve your goal using regular 
 | `TILW_ServiceVehiclesInstruction` | Repairs, refuels or resupplies vehicles.
+| `TILW_RandomFlagInstruction` | Simple Bernoulli experiment that can randomly set a flag or not.
+| `TILW_FlagSamplingInstruction` | Randomly picks and sets k out of several given flags.
 
 Detailed explanations of individual parameters can be seen when hovering over them in the Workbench.
 
